@@ -98,7 +98,7 @@ node --check src/calendar.mjs
 
 ## 许可证
 
-Copyright © 2026 Andy · AI 酋长 Andy。
+Copyright © 2026 Andy · AI酋长Andy。
 
 当前仓库继续沿用 [CC BY-NC 4.0](./LICENSE)，授权范围与历史仓库保持一致。**这是公开源代码的非商业许可，并非 OSI 定义的开源软件许可证**；若希望面向企业提供商业可用的开源 SDK，可另行决定代码与内容的许可策略。
 
@@ -118,3 +118,7 @@ Copyright © 2026 Andy · AI 酋长 Andy。
 企业多账号 OAuth、官方发布 API 真实提交、服务端身份与角色审核、跨设备同步、不可篡改的审计日志，需要真实平台授权与服务端环境。**当前 V3 只提供安全本地优先的半自动流程，不能把导出的 ZIP 或打开官方平台理解为已自动代发**。
 
 用户稿件和审核数据保存在浏览器 localStorage；媒体文件仅在本次会话中临时读取。清理站点数据、换设备或刷新后需重新选择媒体，请定期导出 JSON 备份。
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
